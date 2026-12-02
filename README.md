@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+\<div align="center">
 
 &#x20; \<a href="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence+%26+ML;Building+useful+full-stack+applications;Learning%2C+building%2C+and+improving+every+day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Exploring+Artificial+Intelligence+%26+ML;Building+useful+full-stack+applications;Learning%2C+building%2C+and+improving+every+day)">
 &#x20;   \<img
